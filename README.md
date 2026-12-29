@@ -145,7 +145,7 @@ python pure_reader.py
 
 ```
 pip install pyinstaller
-pyinstaller --noconfirm --onefile --windowed --name PureReader --icon app_icon.ico pure_reader.py
+pyinstaller --noconfirm --onefile --windowed --name PureReader --icon app_icon.ico --version-file version_info.txt pure_reader.py
 ```
 
 - 产物在 `dist\PureReader.exe`，已内置 Python 运行库、tkinter、PyMuPDF、Pillow，不依赖目标电脑上的环境。
@@ -184,6 +184,7 @@ PureReader/
 ├─ pure_reader.py     源码（单文件 Python + tkinter + PyMuPDF）
 ├─ app_icon.ico       程序图标（exe 与窗口标题栏）
 ├─ app_icon.png       图标 PNG 预览
+├─ version_info.txt   PyInstaller 版本资源（exe 文件属性：作者 Gacob2014、版权、版本）
 ├─ 格式图标/           各支持格式的独立图标（bmp / doc / docx / jpeg / jpg / md / pdf / png / txt，各含 ico 与 png）
 └─ README.md
 ```
@@ -193,3 +194,9 @@ PureReader/
 - OCR 使用 Windows 自带语言包（本机为简体中文 + 英文）；手写体、极小字号、旋转 90° 的图片文字识别率会明显下降，识别不出的字自然选不到。
 - PPT / PPTX 需要本机安装 Microsoft PowerPoint 或 WPS 演示；Word / Excel 要获得与 Office 一致的版式，也需要本机装有对应 Office 或 WPS 组件。
 - 翻译使用第三方公共接口，需要网络；MyMemory 匿名额度用完后请切换引擎。
+
+---
+
+## 版权与许可
+
+© 2026 **Gacob2014**. 保留所有权利（All rights reserved）。本仓库中的源代码、可执行文件、图标、文档与截图均为作者原创作品，未经书面许可不得复制、分发、修改或用于商业用途。详见 [LICENSE](LICENSE)。

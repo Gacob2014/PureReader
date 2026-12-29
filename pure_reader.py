@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Copyright © 2026 Gacob2014. All rights reserved.
+# PureReader 为作者原创软件，未经书面许可不得复制、分发、修改或用于商业用途（详见仓库 LICENSE）。
 """PureReader 1.0 —— 轻量本地阅读器（原 PDF reader Lite）
 
 PureReader 1.0 新增
