@@ -1,0 +1,17 @@
+# 构建产物
+bin/
+obj/
+out/
+dist/
+build/
+*.exe
+*.pdb
+*.log
+
+# Python / 打包缓存
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+build/
+dist/
